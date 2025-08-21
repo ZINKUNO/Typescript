@@ -1,0 +1,11 @@
+*{
+    background-color: black;
+    color: lightseagreen;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#user-input{
+    background-color: aliceblue;
+    color: #111;
+    border:none;
+    border-radius: 10px;
+}

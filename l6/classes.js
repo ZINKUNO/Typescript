@@ -212,5 +212,9 @@ const salary = Department2.getSalary(); //without creating object by its class n
 console.log(salary);
 // abstract classes 
 class Department3 {
+    constructor(id, n) {
+        this.id = id;
+        this.name = n;
+    }
 }
 //# sourceMappingURL=classes.js.map

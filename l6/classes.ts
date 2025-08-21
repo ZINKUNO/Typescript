@@ -239,7 +239,28 @@ const salary =Department2.getSalary();//without creating object by its class nam
 console.log(salary);
 
 // abstract classes 
-
-class Department3{
-    
+//declare but not initilazie
+abstract class Department3{
+    name:string;
+    protected employess:string[]=[];
+    protected readonly id:string;
+    constructor(id:string,n:string){ 
+        this.id =id;
+        this.name=n;
+    }
+    abstract describe(this:Department3):void;
+    abstract displayName():void;
 }
+class Subclass extends Department3{
+    constructor(id :string,private reports :string[]){
+        super(id ,"Accounting");
+    }
+    describe(this: Department3): void {
+        console.log("Departement",this.id);
+    }
+    displayName(): void {
+        console.log(this.name);
+    }
+}
+const subclass=new Subclass("D1",[]);
+subclass.describe();
